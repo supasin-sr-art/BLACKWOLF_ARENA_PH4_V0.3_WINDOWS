@@ -1,0 +1,2 @@
+BLACKWOLF V3.2 uses xlsx-js-style for reading and writing Excel workbooks in the browser.
+The upstream license is included in vendor/XLSX_JS_STYLE_LICENSE.

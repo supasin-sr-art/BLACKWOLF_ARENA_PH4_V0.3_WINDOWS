@@ -1,0 +1,39 @@
+BLACKWOLF V3.5 VALIDATION REPORT
+Date: 2026-06-29
+
+Source basis:
+- Pasted code.html supplied by the user
+
+Checks completed:
+PASS JavaScript syntax: app.js
+PASS JavaScript syntax: engine.js
+PASS JavaScript syntax: db.js
+PASS JavaScript syntax: worker.js
+PASS Embedded worker bundle syntax
+PASS HTML parser validation
+PASS All app.js element IDs exist in index.html
+PASS CSS loader and 9 CSS module files exist
+PASS Engine unit test
+PASS Worker unit test
+PASS Workbook output test: Data, ข้อมูลไม่สมบูรณ์, Black List, PV, PV final, Report, _Audit
+
+CSS modules:
+1. css/base.css
+2. css/components.css
+3. css/report.css
+4. css/history.css
+5. css/settings.css
+6. css/overlays.css
+7. css/professional.css
+8. css/responsive.css
+9. css/print.css
+
+Performance controls:
+- External Web Worker
+- Embedded Worker fallback for local-file mode
+- Main-thread fallback with UI yielding
+- Throttled progress log and capped DOM log entries
+- Web preview limit; full Excel output retained
+
+Operational recommendation:
+Use START_LOCAL_WEB.bat or GitHub Pages for the most stable processing of large files.

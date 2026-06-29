@@ -1,0 +1,11 @@
+BLACKWOLF V3.5 — Pasted Code Patch + CSS Split
+
+- Patched directly from user-provided Pasted code.html.
+- Split CSS into 9 maintainable modules.
+- Added missing global status and current run elements required by app.js.
+- Fixed LINE support link and separated visual guide / PDF actions.
+- Added full embedded worker bundle for local-file mode.
+- Added automatic external-worker to embedded-worker fallback.
+- Retained main-thread fallback with UI yielding.
+- Retained 4-day Run History cleanup, Executive Report Viewer, Settings, live clock and guide image.
+- Updated UI to Professional Web V3.5.
